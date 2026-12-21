@@ -1,1 +1,0 @@
-# ghostquantum-site
