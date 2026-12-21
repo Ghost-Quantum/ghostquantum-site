@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTHCP5RB0D"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-ZTHCP5RB0D");</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GhostMail — Professional Email Campaign Platform (In Development) | Ghost Quantum AI</title>
+<meta name="description" content="GhostMail is a self-hosted PHP email campaign platform in development by GHOST CORP QUANTUM. Core product built and tested locally: auth, contacts with consent, templates, campaigns, queue worker, SMTP profiles, unsubscribe/suppression, analytics, API. Draft tiers $19/$49/$119 one-time. Not on sale yet.">
+<link rel="canonical" href="https://ghost-quantum-ai.vercel.app/ghostmail.html">
+<meta property="og:title" content="GhostMail — Professional Email Campaign Platform (In Development)">
+<meta property="og:description" content="Self-hosted PHP email campaign platform. License engine built and tested; campaign modules in development. Checkout opens after sandbox verification.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ghost-quantum-ai.vercel.app/ghostmail.html">
+<meta property="og:site_name" content="Ghost Quantum AI"><meta property="og:image" content="https://ghost-quantum-ai.vercel.app/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>body{margin:0;font-family:system-ui,sans-serif;background:#0b0f1a;color:#eef2ff;line-height:1.65}main{max-width:880px;margin:auto;padding:48px 20px}h1{font-size:clamp(32px,6vw,56px);line-height:1.08}h2{margin-top:36px}.accent{color:#8b5cf6}.card{background:#151b2e;border:1px solid #26304d;border-radius:20px;padding:28px;margin:24px 0}a{color:#c4b5fd}a.btn{display:inline-block;background:#8b5cf6;color:white;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:700;margin:6px 8px 6px 0}span.btn{display:inline-block;background:#26304d;color:#aab4cc;padding:14px 26px;border-radius:999px;font-weight:700;margin:6px 8px 6px 0}li{margin:10px 0}.muted{color:#aab4cc}code{background:#0f1526;padding:2px 7px;border-radius:6px}table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}th,td{border:1px solid #26304d;padding:12px;text-align:left;vertical-align:top}th{background:#151b2e}.price{font-size:28px;font-weight:800}.scroll{overflow-x:auto}.mascot{width:120px;height:auto}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"GhostMail — Professional Email Campaign Platform (In Development)","url":"https://ghost-quantum-ai.vercel.app/ghostmail.html","description":"Self-hosted PHP email campaign platform in development. License activation built and tested; campaign modules planned. Not on sale yet."}</script>
+</head><body><main>
+<p><a href="/">← GHOST QUANTUM store</a></p>
+<img class="mascot" src="/mascot-stamp.webp" alt="GHOST ghost-dragon mascot">
+<h1>GhostMail <span class="accent">— Professional Email Campaign Platform</span></h1>
+<p>A self-hosted PHP email campaign platform designed for businesses, creators and agencies that need control over their email infrastructure — your server, your data, your sending reputation.</p>
+<div class="card"><strong>Status: release candidate, not on sale yet.</strong>
+<p class="muted">The core product and license/Polar fulfillment are built and tested locally (clean install, login, import, queue, retry, unsubscribe). Checkout opens only after a verified Polar sandbox purchase-to-license test and staging smoke test. No testimonials, no customer counts, no invented claims — the same honest-note rule as every GHOST kit.</p>
+<span class="btn" aria-disabled="true">Checkout opens after sandbox verification</span></div>
+
+<h2>What is built today</h2><p><img src="/ghostmail-dashboard.png" alt="GhostMail dashboard screenshot from a local test install" style="max-width:100%;border-radius:12px"></p>
+<ul>
+<li>Self-hosted PHP license activation and validation (Ed25519 signed tokens, domain binding, activation limits).</li>
+<li>License deactivation, revocation and audit logs; signing-key rotation.</li>
+<li>Polar webhook fulfillment: signed verification, idempotent provisioning, refund revocation, secure license delivery.</li>
+<li>Customer activation page with server-side token storage.</li>
+<li>Secure login, user roles (admin/editor/viewer), audit logs.</li>
+<li>Contact management, CSV import/export, consent tracking, segments.</li>
+<li>HTML/plain-text templates, campaign builder, scheduling, queue-based delivery with retry/backoff.</li>
+<li>SMTP profiles (encrypted passwords, connection test, provider rate limits), bounce/complaint handling, unsubscribe + suppression enforcement, campaign analytics, API + signed webhooks.</li>
+<li>Guided installer that locks itself after setup, CLI worker and admin recovery.</li>
+</ul>
+
+<h2>Still to prove before sale</h2>
+<ul>
+<li>Polar sandbox purchase-to-license end-to-end test.</li>
+<li>Real SMTP provider test to a controlled mailbox.</li>
+<li>Production staging smoke test and backup/restore drill on the target host.</li>
+</ul>
+<p class="muted">Campaign sending will not be enabled before consent, unsubscribe and suppression handling exist. GhostMail is designed for opt-in email only — never unsolicited bulk mail.</p>
+
+<h2>Draft pricing (one-time, USD)</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Starter</th><th>Professional</th><th>Agency</th></tr>
+<tr><th>Draft price</th><td><span class="price">$19</span></td><td><span class="price">$49</span></td><td><span class="price">$119</span></td></tr>
+<tr><th>Installations</th><td>Single installation, 1 domain activation</td><td>Up to 3 domain activations</td><td>Up to 10 domain activations, client use</td></tr>
+<tr><th>Support</th><td>Starter support</td><td>Standard updates &amp; support</td><td>Agency support</td></tr>
+</table></div>
+<p class="muted">Draft tiers, to be confirmed in the Polar catalog before checkout opens. Final entitlements are determined server-side by the purchased product, never by this page.</p>
+
+<h2>Installation requirements (planned product)</h2>
+<ul>
+<li>PHP 8.2+ with <code>sodium</code> and <code>pdo_pgsql</code> extensions.</li>
+<li>PostgreSQL database.</li>
+<li>HTTPS on your domain; web root pointed at the app <code>public</code> directory.</li>
+<li>Your own SMTP/provider account for sending (when campaign modules ship).</li>
+</ul>
+
+<h2>How licensing will work</h2>
+<ol>
+<li>Choose an edition and complete Polar checkout.</li>
+<li>Polar confirms payment by signed webhook — never by the success page alone.</li>
+<li>Your license is provisioned automatically and delivered securely by email.</li>
+<li>Install GhostMail, open the license page, enter the key, activate your domain.</li>
+<li>Moving servers? Deactivate the old domain to free the slot, then activate the new one.</li>
+</ol>
+
+<h2>FAQ</h2>
+<p><strong>Can I buy GhostMail today?</strong><br>Not yet. Checkout opens after sandbox verification and the campaign modules are ready to describe accurately.</p>
+<p><strong>Is this a subscription?</strong><br>Planned as one-time license tiers. A cloud SaaS edition is only planned if it is actually built.</p>
+<p><strong>Can I send to purchased lists?</strong><br>No. GhostMail is consent-first: opt-in contacts, working unsubscribe, suppression enforcement.</p>
+<p><strong>What about refunds?</strong><br>Refunded orders have their license revoked. Final policy is published before checkout opens.</p>
+
+<h2>Support</h2>
+<p>Questions about GhostMail or any GHOST kit: <a href="mailto:emailresult94@gmail.com">emailresult94@gmail.com</a>. Never send license keys, passwords or server credentials by email.</p>
+<p><a class="btn" href="/">Browse the 16 live GHOST kits</a></p>
+</main></body></html>

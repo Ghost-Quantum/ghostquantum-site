@@ -17,6 +17,8 @@
 
 ## Products
 
+- [GhostMail — Professional Email Campaign Platform (in development)](https://ghost-quantum-ai.vercel.app/ghostmail.html): Self-hosted PHP email campaign platform in development. License activation and Polar fulfillment built and tested; contacts/campaigns/SMTP planned, not yet on sale. Draft tiers $19/$49/$119 one-time.
+
 - [32-Second AI Shorts Factory Kit — $19](https://buy.polar.sh/polar_cl_mtAHfNpW7rSy0CnaGke7HS2oR1GJaeDkdQrLh1x0StS): Hook formulas, fill-in script templates, caption/word-timing workflow, shot lists, publishing checklists. One-time payment, instant digital delivery via Polar.
 - [Agent Guardrails / Approval-Gate Pack — $39](https://buy.polar.sh/polar_cl_ZLh8daHVSnV2VfbYaFML7eCu9oRM2ebERZ5Pa3k6EQ1): Approval-gate policy system for indie founders running AI agents: 5 risk tiers (read/draft/send/spend/delete), budget caps, kill switch, batched approvals, audit log, 14 eval scenarios. Policy templates, not a security product; no safety guarantee.
 - [GHOST Auto-GTM Kit — $19](https://buy.polar.sh/polar_cl_Rde3G8kxAbGZGPshiSaq8r6iNGShoJ7aKiPD41vSuUE): Buyer profile, prospect search queries, lead scoring rubric, and outreach sequences with anti-spam rules baked in.

@@ -105,8 +105,8 @@ body{background:#F7F3EA!important;color:#171512!important}
 .foot-links a{color:#6B6455;font-size:13px;text-decoration:none}
 .foot-links a:hover{color:#C8501B;text-decoration:underline}
 footer{flex-wrap:wrap}
-0:{"buildId":"oCvmRjH0mXpjbqcJdv0dz","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
-6:T5279,
+0:{"buildId":"Ktxgdq-LaG13fgjgmxgVi","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
+6:T582b,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -212,7 +212,7 @@ footer{flex-wrap:wrap}
       <ul><li>Multi-agent workflow</li><li>Budget circuit-breaker</li><li>BYOK</li><li>Polar wired in</li></ul>
       <p><a class="demo" href="https://agentoffice-kit.vercel.app">Try the free live demo →</a></p>
       <details><summary>Details &amp; honest note</summary><p>Early Bird $79 · Solo $149 · Agency $299. Built for developers/agencies on Next.js. Inspect the demo approval workflow before buying.</p></details></div>
-      <div class="buy"><span class="price">$79</span><a class="btn small" href="https://buy.polar.sh/polar_cl_YF60Sc9FU5MsuqTngBioTdtVqX8SXwjxZ8rae2rxWpU">Buy — $79</a></div></article>
+      <div class="buy"><span class="price">$79</span><a class="btn small" href="https://buy.polar.sh/polar_cl_YF60Sc9FU5MsuqTngBioTdtVqX8SXwjxZ8rae2rxWpU">Early Bird — $79</a><a class="btn small ghost" href="https://buy.polar.sh/polar_cl_ZaqhJ1HjC20C8fQcRM07cYN89vrWOkGgxDM0R2Bu78q">Solo — $149</a><a class="btn small ghost" href="https://buy.polar.sh/polar_cl_v3C9GhGzcihxfaQWXk5rHCVsb0NwkxYr7cM0N41Q9Iu">Agency — $299</a></div></article>
 
     <article class="row"><span class="idx">08</span><div>
       <span class="label">Growth</span><h4>GHOST Auto-GTM Kit</h4>
@@ -234,7 +234,7 @@ footer{flex-wrap:wrap}
       <ul><li>Charts &amp; stat cards</li><li>Live demo</li><li>Solo $29 · Studio $69</li></ul>
       <p><a class="demo" href="https://admin-dashboard-v15-spatial-3d.vercel.app/">Click the live demo →</a></p>
       <details><summary>Details &amp; honest note</summary><p>UI kit — bring your own backend and auth. Instant Polar delivery.</p></details></div>
-      <div class="buy"><span class="price">$29</span><a class="btn small" href="https://buy.polar.sh/polar_cl_SkZaZw6oxZYpSUHyWdp4AB9wFQauDnOLX1aza0wcy79">Buy — $29</a></div></article>
+      <div class="buy"><span class="price">$29</span><a class="btn small" href="https://buy.polar.sh/polar_cl_SkZaZw6oxZYpSUHyWdp4AB9wFQauDnOLX1aza0wcy79">Solo — $29</a><a class="btn small ghost" href="https://buy.polar.sh/polar_cl_OUvqxhUQ8sJCaIDuJ3sb6nBL6gkCfsC73jhBj2IEICn">Studio — $69</a></div></article>
   </div>
 
   <div class="shelf"><h3>I sell online</h3>
@@ -267,6 +267,13 @@ footer{flex-wrap:wrap}
       <ul><li>Citation templates</li><li>Baseline tracker</li><li>AI-visibility scorecard</li></ul>
       <details><summary>Details &amp; honest note</summary><p>One-time payment, no subscription. AI citations cannot be guaranteed — this kit is the system and the measurement, not a promise.</p></details></div>
       <div class="buy"><span class="price">$39</span><a class="btn small" href="https://buy.polar.sh/polar_cl_vyjdhJo5LFtI23KBu15JQEed2Ks9XBf7ktut10ijMeI">Buy — $39</a></div></article>
+    <article class="row"><span class="idx">17</span><div>
+      <span class="label">In development · Email</span><h4>GhostMail — Professional Email Campaign Platform</h4>
+      <p class="desc">Self-hosted PHP email campaign platform for businesses, creators and agencies that want control over their email infrastructure.</p>
+      <ul><li>Core product built</li><li>Consent-first design</li><li>Contacts, campaigns, SMTP queue</li></ul>
+      <p><a class="demo" href="/ghostmail.html">Product details &amp; roadmap →</a></p>
+      <details><summary>Details &amp; honest note</summary><p>Release candidate, not on sale yet. Core product, license engine and Polar fulfillment are built and tested locally. Checkout opens only after Polar sandbox + staging verification — draft tiers Starter $19 / Professional $49 / Agency $119 one-time.</p></details></div>
+      <div class="buy"><span class="price">From $19*</span><span class="btn small ghost" aria-disabled="true">Checkout soon</span></div></article>
   </div>
 </section>
 
@@ -345,6 +352,7 @@ footer{flex-wrap:wrap}
     <a href="/ai-agent-office-pricing.html">AgentOffice pricing</a>
     <a href="/auto-gtm.html">Auto-GTM</a>
     <a href="/crypto-exchange-admin-panel.html">NEXUS admin panel</a>
+    <a href="/ghostmail.html">GhostMail (in development)</a>
     <a href="/qris-fee-calculator.html">Kalkulator fee QRIS</a>
     <a href="/llms.txt">llms.txt</a>
   </nav>
