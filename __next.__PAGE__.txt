@@ -105,8 +105,8 @@ body{background:#F7F3EA!important;color:#171512!important}
 .foot-links a{color:#6B6455;font-size:13px;text-decoration:none}
 .foot-links a:hover{color:#C8501B;text-decoration:underline}
 footer{flex-wrap:wrap}
-0:{"buildId":"Ktxgdq-LaG13fgjgmxgVi","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
-6:T582b,
+0:{"buildId":"6cgNm-pwQPJUVP9Xfqfxa","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
+6:T5929,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -268,12 +268,12 @@ footer{flex-wrap:wrap}
       <details><summary>Details &amp; honest note</summary><p>One-time payment, no subscription. AI citations cannot be guaranteed — this kit is the system and the measurement, not a promise.</p></details></div>
       <div class="buy"><span class="price">$39</span><a class="btn small" href="https://buy.polar.sh/polar_cl_vyjdhJo5LFtI23KBu15JQEed2Ks9XBf7ktut10ijMeI">Buy — $39</a></div></article>
     <article class="row"><span class="idx">17</span><div>
-      <span class="label">In development · Email</span><h4>GhostMail — Professional Email Campaign Platform</h4>
+      <span class="label">New · Email</span><h4>GhostMail — Professional Email Campaign Platform</h4>
       <p class="desc">Self-hosted PHP email campaign platform for businesses, creators and agencies that want control over their email infrastructure.</p>
       <ul><li>Core product built</li><li>Consent-first design</li><li>Contacts, campaigns, SMTP queue</li></ul>
-      <p><a class="demo" href="/ghostmail.html">Product details &amp; roadmap →</a></p>
-      <details><summary>Details &amp; honest note</summary><p>Release candidate, not on sale yet. Core product, license engine and Polar fulfillment are built and tested locally. Checkout opens only after Polar sandbox + staging verification — draft tiers Starter $19 / Professional $49 / Agency $119 one-time.</p></details></div>
-      <div class="buy"><span class="price">From $19*</span><span class="btn small ghost" aria-disabled="true">Checkout soon</span></div></article>
+      <p><a class="demo" href="/ghostmail.html">Product details →</a></p>
+      <details><summary>Details &amp; honest note</summary><p>Self-hosted: you run it on your server and send through your own SMTP provider, permission-based lists only. License key is issued after Polar payment confirmation. Starter 1 domain, Professional 3 domains, Agency 10 domains + client use.</p></details></div>
+      <div class="buy"><span class="price">From $19</span><a class="btn small" href="https://buy.polar.sh/polar_cl_02p3aXoSoUFRG2I4kTYw2sFOOfu82KqieKGfT2LNyag">Professional — $49</a><a class="btn small ghost" href="https://buy.polar.sh/polar_cl_4rDZ3iV2XCgRvP8k79hXLfCCKrl1KK6fAlbRC1cGfF5">Starter — $19</a><a class="btn small ghost" href="https://buy.polar.sh/polar_cl_CsHk1NbKx1ouPOasP7I9RglCrHR4fqTIcKn5e37rb2Q">Agency — $119</a></div></article>
   </div>
 </section>
 
@@ -352,7 +352,7 @@ footer{flex-wrap:wrap}
     <a href="/ai-agent-office-pricing.html">AgentOffice pricing</a>
     <a href="/auto-gtm.html">Auto-GTM</a>
     <a href="/crypto-exchange-admin-panel.html">NEXUS admin panel</a>
-    <a href="/ghostmail.html">GhostMail (in development)</a>
+    <a href="/ghostmail.html">GhostMail</a>
     <a href="/qris-fee-calculator.html">Kalkulator fee QRIS</a>
     <a href="/llms.txt">llms.txt</a>
   </nav>
