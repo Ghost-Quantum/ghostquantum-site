@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTHCP5RB0D"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-ZTHCP5RB0D");document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="buy.polar.sh"]');if(!a)return;var id='';try{id=new URL(a.href).pathname.replace(/^\//,'');}catch(_){}gtag('event','begin_checkout',{checkout_id:id,link_url:a.href,link_text:(a.textContent||'').trim().slice(0,80),page_path:location.pathname});});</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to Find Clients for a Digital Product (Without Spam) | Ghost Quantum AI</title><meta property="og:image" content="https://ghost-quantum-ai.vercel.app/og-cover.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="Ghost Quantum AI 32-Second AI Shorts Factory Kit cover with the ghost-dragon mascot"><meta name="twitter:image" content="https://ghost-quantum-ai.vercel.app/og-cover.jpg"><meta name="twitter:image:alt" content="Ghost Quantum AI 32-Second AI Shorts Factory Kit cover with the ghost-dragon mascot"><meta name="description" content="A practical, anti-spam go-to-market workflow for digital products: define your buyer profile, write prospect search queries, score leads, and send outreach people can opt out of."><link rel="canonical" href="https://ghost-quantum-ai.vercel.app/auto-gtm.html"><meta property="og:title" content="How to Find Clients for a Digital Product (Without Spam) | Ghost Quantum AI"><meta property="og:description" content="A practical, anti-spam go-to-market workflow for digital products: define your buyer profile, write prospect search queries, score leads, and send outreach people can opt out of."><meta property="og:type" content="article"><meta property="og:url" content="https://ghost-quantum-ai.vercel.app/auto-gtm.html"><meta property="og:site_name" content="Ghost Quantum AI"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How to Find Clients for a Digital Product (Without Spam) | Ghost Quantum AI"><meta name="twitter:description" content="A practical, anti-spam go-to-market workflow for digital products: define your buyer profile, write prospect search queries, score leads, and send outreach people can opt out of."><style>body{margin:0;font-family:system-ui,sans-serif;background:#0b0f1a;color:#eef2ff;line-height:1.65}main{max-width:880px;margin:auto;padding:48px 20px}h1{font-size:clamp(32px,6vw,56px);line-height:1.08}h2{margin-top:36px}.accent{color:#8b5cf6}.card{background:#151b2e;border:1px solid #26304d;border-radius:20px;padding:28px;margin:24px 0}a{color:#c4b5fd}a.btn{display:inline-block;background:#8b5cf6;color:white;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:700}li{margin:10px 0}.muted{color:#aab4cc}code{background:#0f1526;padding:2px 7px;border-radius:6px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Find Clients for a Digital Product (Without Spam)","description":"A practical, anti-spam go-to-market workflow for digital products: define your buyer profile, write prospect search queries, score leads, and send outreach people can opt out of.","author":{"@type":"Organization","name":"Ghost Quantum AI","url":"https://ghost-quantum-ai.vercel.app/"},"publisher":{"@type":"Organization","name":"Ghost Quantum AI","url":"https://ghost-quantum-ai.vercel.app/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://ghost-quantum-ai.vercel.app/auto-gtm.html"},"url":"https://ghost-quantum-ai.vercel.app/auto-gtm.html"}</script></head><body><main>
+<p class="accent"><strong><a href="index.html" style="color:#8b5cf6;text-decoration:none">GHOST QUANTUM AI</a></strong></p>
+<h1>How to find clients for a digital product — without spam</h1>
+<p class="muted">Most digital products don't fail on quality. They fail because nobody who needs them ever hears about them. This is the go-to-market workflow we built for our own store: define exactly who it's for, find those people in public, score them honestly, and write outreach a human would be fine receiving. No scraped lists, no blast sending, no fake claims.</p>
+
+<h2>Step 1: Write the buyer profile before you search</h2>
+<p>"Everyone" is not a market. A usable buyer profile (ICP) names four things:</p>
+<ul>
+<li><strong>Who:</strong> role and situation, e.g. "solo creator posting Shorts who edits by hand".</li>
+<li><strong>Pain:</strong> the specific friction your product removes, in their words.</li>
+<li><strong>Signals:</strong> public evidence they have the pain now — posting cadence, tools they mention, questions they ask in communities.</li>
+<li><strong>Disqualifiers:</strong> who you will not contact, e.g. people who already sell a competing product, or anyone whose contact details aren't public.</li>
+</ul>
+
+<h2>Step 2: Turn the profile into search queries</h2>
+<p>Good queries combine the pain with a public place. Patterns that work:</p>
+<ul>
+<li><code>"[pain phrase]" site:[community or platform]</code></li>
+<li><code>[role] + [tool they use] + "how do I"</code></li>
+<li><code>"looking for" + [category] + [niche]</code></li>
+</ul>
+<p>Run them manually, read what people actually wrote, and only keep prospects whose public posts match your signals. If you can't explain in one sentence why this person, they don't go on the list.</p>
+
+<h2>Step 3: Score leads out of 100</h2>
+<ul>
+<li><strong>Fit (40):</strong> matches the buyer profile and shows the pain publicly.</li>
+<li><strong>Timing (30):</strong> active recently, launching, hiring, or asking the exact question your product answers.</li>
+<li><strong>Reachability (20):</strong> a public, appropriate contact channel exists.</li>
+<li><strong>Trust (10):</strong> real presence, consistent identity, no red flags.</li>
+</ul>
+<p>Contact the top of the list first. A short list of 20 well-matched people beats 2,000 strangers every time — and it keeps your domain and accounts safe.</p>
+
+<h2>Step 4: Write outreach like a person</h2>
+<ul>
+<li>One specific observation about their public work, then one sentence on what you made and who it helps.</li>
+<li>Link to a free sample or lead magnet before asking for a purchase.</li>
+<li>One follow-up, a few days later, shorter than the first. Then stop.</li>
+<li>Every message carries a clear opt-out, and opt-outs go on a suppression list you actually honor.</li>
+</ul>
+
+<h2>The anti-spam rules baked into our system</h2>
+<ul>
+<li>No purchased or scraped contact lists; public signals only.</li>
+<li>No income or results claims you can't prove.</li>
+<li>Human sends every message; automation prepares, it does not blast.</li>
+<li>Respect the law where your prospect lives (CAN-SPAM, GDPR, CASL and equivalents) and the terms of every platform you touch.</li>
+</ul>
+<p class="muted">This is slower than spam for exactly one week. After that it's faster, because your accounts, domain, and reputation are still alive.</p>
+
+<div class="card"><h2>GHOST Auto-GTM Kit — $19</h2><p class="muted">The planner we use: paste in your product and get your buyer profile, prospect search queries, a lead scoring rubric, and outreach email sequences with the anti-spam rules above baked in. Local kit, educational, no income guarantees.</p><a class="btn" href="https://buy.polar.sh/polar_cl_Rde3G8kxAbGZGPshiSaq8r6iNGShoJ7aKiPD41vSuUE">Get Auto-GTM — $19</a></div>
+
+<div class="card"><h2>Building the product first?</h2><p class="muted">Start with the free 10 Hook Formulas pack, or the full 32-Second AI Shorts Factory Kit if your product is content.</p><a class="btn" href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get the free pack</a> <a class="btn" href="https://buy.polar.sh/polar_cl_mtAHfNpW7rSy0CnaGke7HS2oR1GJaeDkdQrLh1x0StS">Shorts Kit — $19</a></div>
+
+<p class="muted">More from Ghost Quantum AI: <a href="index.html">store home</a> · <a href="hooks.html">10 hook formulas for AI Shorts</a> · <a href="https://www.youtube.com/@GhostQuantumAI">youtube.com/@GhostQuantumAI</a> · <a href="https://x.com/Ghost_QuantumAI">x.com/Ghost_QuantumAI</a></p>
+<p class="muted">© Ghost Quantum AI</p>
+<nav aria-label="Related guides"><p class="muted">Related: <a href="ai-agent-office.html">AI agent office guide</a> · <a href="ai-agent-office-pricing.html">AI agent office pricing</a> · <a href="faceless-ai-shorts.html">faceless AI Shorts workflow</a> · <a href="hooks.html">hook formulas</a> · <a href="ai-shorts-script-template.html">32-second script template</a> · <a href="faceless-shorts-results.html">published Shorts results</a> · <a href="qris-fee-calculator.html">QRIS fee calculator</a> · <a href="ghost-yt-team.html">GHOST YT Team</a> · <a href="crypto-exchange-admin-panel.html">NEXUS admin panel</a> · <a href="index.html">store home</a></p></nav>
+</main></body></html>
