@@ -35,9 +35,21 @@
 <ul>
 <li>You bring your server (PHP 8.2+ + PostgreSQL) and your own SMTP/provider account; deliverability depends on your setup and list quality — no deliverability promises.</li>
 <li>License activation runs on our license server, which is being moved to permanent hosting; your Polar license key and download are issued by Polar immediately regardless.</li>
-<li>Early-stage product built in public: expect updates, report issues to support.</li>
+<li>Early release (RC1), not Production 1.0: built in public, expect updates and rough edges, report issues to support. Real-SMTP staging smoke tests are still being completed — test on your own staging first.</li>
 </ul>
 <p class="muted">Campaign sending will not be enabled before consent, unsubscribe and suppression handling exist. GhostMail is designed for opt-in email only — never unsolicited bulk mail.</p>
+
+<h2>GhostMail vs free alternatives — honestly</h2>
+<p>Free, mature self-hosted options exist, and for many people they are the right choice. Sending campaigns through your own SMTP, managing contacts, templates, scheduling and unsubscribe handling are <em>shared</em> capabilities across all of these tools — we do not claim them as a GhostMail differentiator.</p>
+<div class="scroll"><table>
+<tr><th></th><th>GhostMail</th><th>listmonk</th><th>Mautic</th><th>phpList</th></tr>
+<tr><th>Price</th><td>One-time license $19/$49/$119</td><td>Free, open source</td><td>Free, open source</td><td>Free, open source</td></tr>
+<tr><th>Stack</th><td>PHP 8.2+ + PostgreSQL, your own SMTP</td><td>Single Go binary + PostgreSQL, your own SMTP</td><td>PHP + MySQL/MariaDB, your own SMTP</td><td>PHP + MySQL, your own SMTP</td></tr>
+<tr><th>Focus</th><td>Narrow: permission-based campaigns with consent tracking, unsubscribe and suppression enforcement built into the workflow</td><td>Fast, focused newsletter/mailing-list manager</td><td>Broader marketing automation (campaigns, segments, landing pages, tracking)</td><td>Long-running newsletter manager with a large plugin ecosystem</td></tr>
+<tr><th>Maturity</th><td>Early release (RC1), not Production 1.0</td><td>Mature, widely deployed</td><td>Mature, widely deployed</td><td>Mature, decades old</td></tr>
+</table></div>
+<p><strong>Why pay when free exists?</strong> Only if the specific shape fits you: a small PHP app you can run on modest hosting you control (check that your host offers PostgreSQL — not every shared-hosting plan does), a deliberately narrow permission-based workflow where consent, unsubscribe and suppression are first-class rather than add-ons, and a one-time license instead of a monthly SaaS subscription for renting access to your own list. Paying also funds continued development of an early-stage product — it does not buy deliverability, sales, or magic: your SMTP, your list quality and your sending reputation still decide results.</p>
+<p><strong>When to choose the free tools instead:</strong> if you want a mature, battle-tested system today, need marketing automation beyond campaigns (Mautic), want a single-binary install (listmonk), or rely on a specific plugin (phpList) — use them, with our respect. GhostMail is for people who prefer its focused PHP + consent-first shape and are comfortable adopting an RC1 early release.</p>
 
 <h2>Pricing (one-time, USD)</h2>
 <div class="scroll"><table>
