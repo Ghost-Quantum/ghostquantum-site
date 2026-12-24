@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-7:I[97367,["/_next/static/chunks/42879de7b8087bc9.js"],"OutletBoundary"]
+7:I[8084,[],"OutletBoundary"]
 8:"$Sreact.suspense"
 :HL["https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","style"]
 2:T1eb1,
@@ -105,8 +105,8 @@ body{background:#F7F3EA!important;color:#171512!important}
 .foot-links a{color:#6B6455;font-size:13px;text-decoration:none}
 .foot-links a:hover{color:#C8501B;text-decoration:underline}
 footer{flex-wrap:wrap}
-0:{"buildId":"O0vRAz4un7w0YuJI8B-SU","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
-6:T5cf2,
+0:{"buildId":"ELDpCz6cfccQiqHOiUlam","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
+6:T63aa,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -132,7 +132,7 @@ footer{flex-wrap:wrap}
 </div>
 
 <div class="proof">
-  <span><b>18</b> kits &amp; tools</span>
+  <span><b>19</b> kits &amp; services &amp; tools</span>
   <span><b>Daily</b> Shorts shipped in public</span>
   <span><b>25 videos · 3,695 public views</b> measured 13 Dec 2026</span>
   <span><b>$0</b> income promises — honest notes on every kit</span>
@@ -284,6 +284,16 @@ footer{flex-wrap:wrap}
       <details><summary>Details &amp; honest note</summary><p>No live feed, no signals, not a bot, not financial advice, no profit promise. Demo rows labeled; journal starts empty. You analyze your own charts and execute manually.</p></details></div>
       <div class="buy"><span class="price">$29</span><a class="btn small" href="https://buy.polar.sh/polar_cl_1judK0qGwoBVQzP7t5yoqUGfELPUNY6Pxi1EB3AeZlW">Buy — $29</a></div></article>
   </div>
+
+  <div class="shelf"><h3>I run a local business</h3>
+    <article class="row" id="local-growth-audit"><span class="idx">19</span><div>
+      <span class="label">New · Audit service</span><h4>GHOST Local Growth Audit</h4>
+      <p class="desc">Find the leaks before you buy more ads. We score your Google profile, reviews, website, AI search visibility, social proof and offer — then hand you the fix list in priority order.</p>
+      <ul><li>Free Mini Audit — $0</li><li>Full Audit — $49</li><li>Audit + Growth Bundle — $149</li><li>6-area scorecard</li></ul>
+      <p><a class="demo" href="/local-growth-audit.html">Audit details &amp; free mini audit form →</a></p>
+      <details><summary>Details &amp; honest note</summary><p>Public listings and pages only — no passwords, ever. No ranking, call or sales guarantees, and we never buy reviews or fake engagement. The free mini audit is open now; paid checkout for the $49 Full Audit and $149 Bundle is opening soon, so those buttons join the waitlist by email and no payment is taken yet.</p></details></div>
+      <div class="buy"><span class="price">From $0</span><a class="btn small" href="/local-growth-audit.html#free-mini-audit">Free Mini Audit — $0</a><a class="btn small ghost" href="mailto:emailresult94@gmail.com?subject=Full%20Audit%20%2449%20waitlist">Full Audit — $49 waitlist</a><a class="btn small ghost" href="mailto:emailresult94@gmail.com?subject=Growth%20Bundle%20%24149%20waitlist">Bundle — $149 waitlist</a></div></article>
+  </div>
 </section>
 
 <section id="inside">
@@ -362,9 +372,13 @@ footer{flex-wrap:wrap}
     <a href="/auto-gtm.html">Auto-GTM</a>
     <a href="/crypto-exchange-admin-panel.html">NEXUS admin panel</a>
     <a href="/ghostmail.html">GhostMail</a>
+    <a href="/local-growth-audit.html">Local Growth Audit</a>
     <a href="/#xauusd">XAUUSD SMC dashboard</a>
     <a href="/qris-fee-calculator.html">Kalkulator fee QRIS</a>
     <a href="/llms.txt">llms.txt</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/contact.html">Contact</a>
   </nav>
 </footer>
 </div>

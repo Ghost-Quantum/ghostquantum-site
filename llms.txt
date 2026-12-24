@@ -34,6 +34,8 @@
 - [Admin Dashboard V15 Solo — $29](https://buy.polar.sh/polar_cl_SkZaZw6oxZYpSUHyWdp4AB9wFQauDnOLX1aza0wcy79): Spatial 3D React/Tailwind admin UI kit, 1 commercial project. Live demo: https://admin-dashboard-v15-spatial-3d.vercel.app/.
 - [Admin Dashboard V15 Studio — $69](https://buy.polar.sh/polar_cl_OUvqxhUQ8sJCaIDuJ3sb6nBL6gkCfsC73jhBj2IEICn): Studio tier with unlimited client projects and white-label rights.
 
+- [GHOST Local Growth Audit — Free Mini $0 / Full $49 / Bundle $149](https://ghost-quantum-ai.vercel.app/local-growth-audit.html): Audit service for local businesses covering Google profile, reviews, website, AI search visibility, social proof and offer, with a prioritized fix list. Free mini audit request form on the page; paid tiers are waitlist by email until checkout opens. No ranking or sales guarantees; no fake reviews.
+
 ## Optional
 
 - [AgentOffice Kit live demo](https://agentoffice-kit.vercel.app/): Free demo of the AI virtual office before buying.
