@@ -105,8 +105,8 @@ body{background:#F7F3EA!important;color:#171512!important}
 .foot-links a{color:#6B6455;font-size:13px;text-decoration:none}
 .foot-links a:hover{color:#C8501B;text-decoration:underline}
 footer{flex-wrap:wrap}
-0:{"buildId":"MGZfZAkR3vEu83ccI2nU-","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
-6:T645f,
+0:{"buildId":"cl9YqG3jcLlAC_tNgh3Rl","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
+6:T6981,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -132,7 +132,7 @@ footer{flex-wrap:wrap}
 </div>
 
 <div class="proof">
-  <span><b>19</b> kits &amp; services &amp; tools</span>
+  <span><b>20</b> kits &amp; services &amp; tools</span>
   <span><b>Daily</b> Shorts shipped in public</span>
   <span><b>25 videos · 3,695 public views</b> measured 13 Dec 2026</span>
   <span><b>$0</b> income promises — honest notes on every kit</span>
@@ -293,6 +293,13 @@ footer{flex-wrap:wrap}
       <p><a class="demo" href="/local-growth-audit.html">Audit details &amp; free mini audit form →</a></p>
       <details><summary>Details &amp; honest note</summary><p>Public listings and pages only — no passwords, ever. No ranking, call or sales guarantees, and we never buy reviews or fake engagement. The free mini audit is open now, and the $49 Full Audit and $149 Bundle check out securely via Polar; after checkout, email your business details so we can start.</p></details></div>
       <div class="buy"><span class="price">From $0</span><a class="btn small" href="/local-growth-audit.html#free-mini-audit">Free Mini Audit — $0</a><a class="btn small" href="https://buy.polar.sh/polar_cl_qAPrO55NFPgk2kRJjSiOJRi5nhNR7stJEloIZ02qnTL">Full Audit — $49</a><a class="btn small ghost" href="https://buy.polar.sh/polar_cl_gUPYbgEATaETj8dwajWGhSIZ08j0vVU2wDM8347wQYD">Bundle — $149</a></div></article>
+    <article class="row" id="ai-ad-pilot"><span class="idx">20</span><div>
+      <span class="label">New · Pilot service</span><h4>GHOST AI Ad Pilot</h4>
+      <p class="desc">Five vertical ads for your business, scripts approved before production: 30s masters (9:16) + 15s cutdowns, voiceover, captions and cover frames — or scale to 20 variations. Pilot pricing while we build the portfolio in public.</p>
+      <ul><li>Starter, 5 ads — $99</li><li>Variation Pack, 20 variations — $299</li><li>Script + shot list first</li><li>2 revision rounds</li></ul>
+      <p><a class="demo" href="/ai-ad-pilot.html">Pilot details &amp; intake form →</a></p>
+      <details><summary>Details &amp; honest note</summary><p>Our published examples are concept specs with fictional brands, not client results. No views, sales or ROAS guarantees; ad spend and media buying are not included. Pilot intake is by email while checkout is set up — we confirm fit, then send your payment link at the locked $99/$299 price.</p></details></div>
+      <div class="buy"><span class="price">From $99</span><a class="btn small" href="/ai-ad-pilot.html#pilot-intake">Request pilot slot</a><a class="btn small ghost" href="/ai-ad-pilot.html#pricing">See $99 / $299</a></div></article>
   </div>
 </section>
 
@@ -373,6 +380,7 @@ footer{flex-wrap:wrap}
     <a href="/crypto-exchange-admin-panel.html">NEXUS admin panel</a>
     <a href="/ghostmail.html">GhostMail</a>
     <a href="/local-growth-audit.html">Local Growth Audit</a>
+    <a href="/ai-ad-pilot.html">AI Ad Pilot</a>
     <a href="/#xauusd">XAUUSD SMC dashboard</a>
     <a href="/qris-fee-calculator.html">Kalkulator fee QRIS</a>
     <a href="/llms.txt">llms.txt</a>
