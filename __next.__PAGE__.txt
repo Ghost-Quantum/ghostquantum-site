@@ -105,8 +105,8 @@ body{background:#F7F3EA!important;color:#171512!important}
 .foot-links a{color:#6B6455;font-size:13px;text-decoration:none}
 .foot-links a:hover{color:#C8501B;text-decoration:underline}
 footer{flex-wrap:wrap}
-0:{"buildId":"oKaORjCsJ6xtdqoyYfNWV","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
-6:T6387,
+0:{"buildId":"MGZfZAkR3vEu83ccI2nU-","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],null,"$L5"]}],"loading":null,"isPartial":false}
+6:T645f,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -380,6 +380,7 @@ footer{flex-wrap:wrap}
     <a href="/terms.html">Terms</a>
     <a href="/contact.html">Contact</a>
   </nav>
+  <a href="https://backlinklog.com/listing/ghostquantum.loc.cc?utm_source=backlinklog&utm_medium=badge"><img src="https://backlinklog.com/badge/ghostquantum.loc.cc.svg" alt="BacklinkLog" width="160" height="40"></a>
 </footer>
 </div>
 
