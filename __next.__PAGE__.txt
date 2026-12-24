@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-9:I[78800,["/_next/static/chunks/240461da8f3815e6.js","/_next/static/chunks/8915bb5eb431a067.js"],"default"]
-a:I[97367,["/_next/static/chunks/42879de7b8087bc9.js"],"OutletBoundary"]
-b:"$Sreact.suspense"
+8:I[936,["974","static/chunks/app/page-fb2c6bd39bc75f01.js"],"default"]
+9:I[8084,[],"OutletBoundary"]
+a:"$Sreact.suspense"
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","style"]
 2:T35a7,
 
@@ -132,8 +132,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 }
 @media(max-width:430px){.brand{font-size:12px}.nav .btn.ink{display:none}.mobile-menu{margin-left:auto}h1{font-size:40px}.btn{width:auto}.cta-row .btn{flex:1}}
 
-0:{"buildId":"ZoeK78Opf-N06d4lcLLdk","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5"],["$L6"],"$L7"]}],"loading":null,"isPartial":false}
-8:T6e3a,
+0:{"buildId":"1EzUZq3QEH9rxciPYm1ao","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5"],null,"$L6"]}],"loading":null,"isPartial":false}
+7:T6e3a,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -427,9 +427,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
   <a class="btn" href="https://buy.polar.sh/polar_cl_mtAHfNpW7rSy0CnaGke7HS2oR1GJaeDkdQrLh1x0StS">Factory Kit — $19</a>
 </div>
 
-3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$8"}}]
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]
 4:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('section,.hero,.proof').forEach(el=>{el.classList.add('reveal');io.observe(el)});"}}]
-5:["$","$L9",null,{}]
-6:["$","script","script-0",{"src":"/_next/static/chunks/8915bb5eb431a067.js","async":true}]
-7:["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]
-c:null
+5:["$","$L8",null,{}]
+6:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null
