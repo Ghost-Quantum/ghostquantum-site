@@ -132,7 +132,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 }
 @media(max-width:430px){.brand{font-size:12px}.nav .btn.ink{display:none}.mobile-menu{margin-left:auto}h1{font-size:40px}.btn{width:auto}.cta-row .btn{flex:1}}
 
-0:{"buildId":"klVCdOeyNRRLf-n1-1WjQ","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"],null,"$L7"]}],"loading":null,"isPartial":false}
+0:{"buildId":"oiE7s9YGFHImNRzLF--ls","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"],null,"$L7"]}],"loading":null,"isPartial":false}
 8:T1b3a,
 .hero-buy{margin-top:16px;font-size:14px;color:var(--muted)}
 .hero-buy a{color:#e9d5ff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
@@ -202,7 +202,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 @media(max-width:520px){.trust-strip{grid-template-columns:1fr}.flag-buy .btn{flex:1}}
 @media (prefers-reduced-motion:reduce){.flag{transition:none;transform:none}.sticky-cta{transition:none}}
 3:["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$8"}}]
-9:T9868,
+9:T985e,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -222,7 +222,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
       <a class="btn" href="#kits">EXPLORE PRODUCTS →</a>
       <a class="btn ghost" href="#universe">DISCOVER THE UNIVERSE</a>
     </div>
-    <p class="hero-buy">Start free: <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">10 hook formulas, $0</a> · Most start here: <a href="https://buy.polar.sh/polar_cl_mtAHfNpW7rSy0CnaGke7HS2oR1GJaeDkdQrLh1x0StS">Factory Kit — $19</a></p>
+    <p class="hero-buy">Start free: <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">10 hook formulas, $0</a> · Full system: <a href="https://buy.polar.sh/polar_cl_mtAHfNpW7rSy0CnaGke7HS2oR1GJaeDkdQrLh1x0StS">Factory Kit — $19</a></p>
     <p class="micro">One-time payment · Instant digital delivery via Polar · Services via Whop · No subscription</p>
   </div>
   <figure class="stamp"><img src="/ghost-dragon-godmode.webp" srcset="/ghost-dragon-godmode-640.webp 640w, /ghost-dragon-godmode.webp 840w" sizes="(max-width: 820px) 92vw, 560px" width="840" height="840" fetchpriority="high" alt="GHOST QUANTUM ghost dragon holding a holographic envelope, purple and blue quantum energy">
@@ -237,14 +237,14 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 <div class="proof">
   <span><b>20</b> kits &amp; services &amp; tools</span>
   <span><b>Daily</b> Shorts shipped in public</span>
-  <span><b>25 videos · 3,695 public views</b> measured 13 Dec 2026</span>
+  <span><b>Episode 26 live</b> 25 Dec 2026 — dated proof, updated as we ship</span>
   <span><b>$0</b> income promises — honest notes on every kit</span>
 </div>
 
 
 <section id="flagships">
   <div class="sec-head"><span class="no">★</span><h2>Flagships. Start with the andalan.</h2></div>
-  <p class="sec-sub">The four offers buyers ask about first — exact prices, exact checkout, honest limits on every card below. Everything else lives on the shelves further down.</p>
+  <p class="sec-sub">Start with these four offers — exact prices, exact checkout, honest limits on every card below. Everything else lives on the shelves further down.</p>
   <div class="flag-grid">
     <article class="flag" data-flagship="Factory Kit">
       <div class="flag-visual" aria-hidden="true"><div class="fv-mock">
@@ -333,7 +333,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
       <p>Episode brief, storyboard and QA checklist on a 7-step path to your first published 32-second Short.</p>
       <div class="price">$7 <small>one-time</small></div>
       <a class="btn ghost" href="https://buy.polar.sh/polar_cl_mwk6siSDvcv6R7wNWROClkUDXIvF1fofS4Qbi1Sv7YN">Get the Starter — $7</a></article>
-    <article class="step hot"><span class="tag">Step 3 · Most start here</span><h3>32-Second AI Shorts Factory Kit</h3>
+    <article class="step hot"><span class="tag">Step 3 · Full system</span><h3>32-Second AI Shorts Factory Kit</h3>
       <p>The full production system: hooks, scripts, captions, shot lists, render QA and publishing pack.</p>
       <div class="price">$19 <small>one-time</small></div>
       <a class="btn" href="https://buy.polar.sh/polar_cl_mtAHfNpW7rSy0CnaGke7HS2oR1GJaeDkdQrLh1x0StS">Get the Factory Kit — $19</a></article>
@@ -370,7 +370,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
       <span class="label">5-agent team</span><h4>GHOST YT Team — 5-Agent Shorts Crew</h4>
       <p class="desc">Scout, Writer, Packager, Editor and Analyst as ready-to-use agent skills with a daily workflow.</p>
       <ul><li>5 role skills</li><li>Daily production loop</li><li>Retention analysis</li></ul>
-      <details><summary>Details &amp; honest note</summary><p>The system we run ourselves, early-stage and honest about it: 25 videos, 3,695 public views, 1 subscriber (13 Dec 2026). Views are not revenue; no income guarantee.</p></details></div>
+      <details><summary>Details &amp; honest note</summary><p>The system we run ourselves, early-stage and honest about it: Episode 26 shipped 25 Dec 2026, daily Shorts in public. Views are not revenue; no income guarantee.</p></details></div>
       <div class="buy"><span class="price">$19</span><a class="btn small" href="https://buy.polar.sh/polar_cl_3EpVoPI2jYUGvf96qwkkhVFYZIBoFxAI8EewY2EoJZJ">Buy — $19</a></div></article>
 
     <article class="row"><span class="idx">03</span><div>
