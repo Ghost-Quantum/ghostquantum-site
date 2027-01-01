@@ -132,7 +132,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 }
 @media(max-width:430px){.brand{font-size:12px}.nav .btn.ink{display:none}.mobile-menu{margin-left:auto}h1{font-size:40px}.btn{width:auto}.cta-row .btn{flex:1}}
 
-0:{"buildId":"ErWKYdoAPKi3wUvV2whg0","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"],["$L7"],"$L8"]}],"loading":null,"isPartial":false}
+0:{"buildId":"-yjWTf4LhGZp7ALxQnNIB","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"],["$L7"],"$L8"]}],"loading":null,"isPartial":false}
 9:T1b3a,
 .hero-buy{margin-top:16px;font-size:14px;color:var(--muted)}
 .hero-buy a{color:#e9d5ff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
@@ -202,7 +202,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 @media(max-width:520px){.trust-strip{grid-template-columns:1fr}.flag-buy .btn{flex:1}}
 @media (prefers-reduced-motion:reduce){.flag{transition:none;transform:none}.sticky-cta{transition:none}}
 3:["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$9"}}]
-a:Tabbc,
+a:Tac9e,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -440,7 +440,7 @@ a:Tabbc,
       <p class="desc">Let your AI agent work autonomously — without letting it spend, send, or delete on its own. The exact approval fences we run ourselves.</p>
       <ul><li>5 risk tiers: read/draft/send/spend/delete</li><li>Budget caps + kill switch</li><li>14 eval scenarios</li></ul>
       <details><summary>Details &amp; honest note</summary><p>Policy templates, not a security product — no safety or compliance guarantee. One-time payment, instant Polar delivery.</p></details></div>
-      <div class="buy"><span class="price">$39</span><a class="btn small" href="https://buy.polar.sh/polar_cl_ZLh8daHVSnV2VfbYaFML7eCu9oRM2ebERZ5Pa3k6EQ1">Buy — $39</a></div></article>
+      <div class="buy"><span class="price">$39</span><a class="btn ghost small" href="/agent-hq-template-pack.html">Details</a><a class="btn small" href="https://buy.polar.sh/polar_cl_ZLh8daHVSnV2VfbYaFML7eCu9oRM2ebERZ5Pa3k6EQ1">Buy — $39</a></div></article>
 
     <article class="row"><span class="idx">10</span><div>
       <span class="label">UI kit</span><h4>Admin Dashboard V15 — Spatial 3D</h4>
@@ -448,7 +448,7 @@ a:Tabbc,
       <ul><li>Charts &amp; stat cards</li><li>Live demo</li><li>Solo $29 · Studio $69</li></ul>
       <p><a class="demo" href="https://admin-dashboard-v15-spatial-3d.vercel.app/">Click the live demo →</a></p>
       <details><summary>Details &amp; honest note</summary><p>UI kit — bring your own backend and auth. Instant Polar delivery.</p></details></div>
-      <div class="buy"><span class="price">$29</span><a class="btn small" href="https://buy.polar.sh/polar_cl_SkZaZw6oxZYpSUHyWdp4AB9wFQauDnOLX1aza0wcy79">Solo — $29</a><a class="btn small ghost" href="https://buy.polar.sh/polar_cl_OUvqxhUQ8sJCaIDuJ3sb6nBL6gkCfsC73jhBj2IEICn">Studio — $69</a></div></article>
+      <div class="buy"><span class="price">$29</span><a class="btn ghost small" href="/local-lead-reply-kit.html">Details</a><a class="btn small" href="https://buy.polar.sh/polar_cl_SkZaZw6oxZYpSUHyWdp4AB9wFQauDnOLX1aza0wcy79">Solo — $29</a><a class="btn small ghost" href="https://buy.polar.sh/polar_cl_OUvqxhUQ8sJCaIDuJ3sb6nBL6gkCfsC73jhBj2IEICn">Studio — $69</a></div></article>
   </div>
 
   <div class="shelf"><h3>I sell online</h3>
@@ -632,8 +632,9 @@ a:Tabbc,
     <a href="/local-growth-audit.html">Local Growth Audit</a>
     <a href="/ai-ad-pilot.html">AI Ad Pilot</a>
     <a href="/#superintelligence-labs">Superintelligence Labs</a>
-    <a href="/#ghost-agent-hq">GHOST Agent HQ</a>
-    <a href="/#ghost-local-lead-reply-kit">GHOST Local Lead Reply Kit</a>
+    <a href="/agent-hq-template-pack.html">GHOST Agent HQ</a>
+    <a href="/local-lead-reply-kit.html">GHOST Local Lead Reply Kit</a>
+    <a href="/ghost-markas-3d-office.html">GHOST Markas 3D Office</a>
     <a href="/#xauusd">XAUUSD SMC dashboard</a>
     <a href="/qris-fee-calculator.html">Kalkulator fee QRIS</a>
     <a href="/llms.txt">llms.txt</a>
