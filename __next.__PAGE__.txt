@@ -132,7 +132,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 }
 @media(max-width:430px){.brand{font-size:12px}.nav .btn.ink{display:none}.mobile-menu{margin-left:auto}h1{font-size:40px}.btn{width:auto}.cta-row .btn{flex:1}}
 
-0:{"buildId":"-yjWTf4LhGZp7ALxQnNIB","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"],["$L7"],"$L8"]}],"loading":null,"isPartial":false}
+0:{"buildId":"EY9S28y-RhzfxhpzHzQH2","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"],["$L7"],"$L8"]}],"loading":null,"isPartial":false}
 9:T1b3a,
 .hero-buy{margin-top:16px;font-size:14px;color:var(--muted)}
 .hero-buy a{color:#e9d5ff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
@@ -387,7 +387,7 @@ a:Tac9e,
       <span class="label">5-agent team</span><h4>GHOST YT Team — 5-Agent Shorts Crew</h4>
       <p class="desc">Scout, Writer, Packager, Editor and Analyst as ready-to-use agent skills with a daily workflow.</p>
       <ul><li>5 role skills</li><li>Daily production loop</li><li>Retention analysis</li></ul>
-      <details><summary>Details &amp; honest note</summary><p>The system we run ourselves, early-stage and honest about it: Episode 26 shipped 25 Dec 2026, daily Shorts in public. Views are not revenue; no income guarantee.</p></details></div>
+      <details><summary>Details &amp; honest note</summary><p>The system we run ourselves, early-stage and honest about it: Episode 27 shipped 26 Dec 2026, daily Shorts in public. Views are not revenue; no income guarantee.</p></details></div>
       <div class="buy"><span class="price">$19</span><a class="btn small" href="https://buy.polar.sh/polar_cl_3EpVoPI2jYUGvf96qwkkhVFYZIBoFxAI8EewY2EoJZJ">Buy — $19</a></div></article>
 
     <article class="row"><span class="idx">03</span><div>
