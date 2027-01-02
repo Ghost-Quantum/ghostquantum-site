@@ -132,7 +132,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 }
 @media(max-width:430px){.brand{font-size:12px}.nav .btn.ink{display:none}.mobile-menu{margin-left:auto}h1{font-size:40px}.btn{width:auto}.cta-row .btn{flex:1}}
 
-0:{"buildId":"EY9S28y-RhzfxhpzHzQH2","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"],["$L7"],"$L8"]}],"loading":null,"isPartial":false}
+0:{"buildId":"udOrEO7A9w5qGtpnHGNPY","rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap","rel":"stylesheet"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6"],["$L7"],"$L8"]}],"loading":null,"isPartial":false}
 9:T1b3a,
 .hero-buy{margin-top:16px;font-size:14px;color:var(--muted)}
 .hero-buy a{color:#e9d5ff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
@@ -202,7 +202,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--faint);f
 @media(max-width:520px){.trust-strip{grid-template-columns:1fr}.flag-buy .btn{flex:1}}
 @media (prefers-reduced-motion:reduce){.flag{transition:none;transform:none}.sticky-cta{transition:none}}
 3:["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$9"}}]
-a:Tac9e,
+a:Tad7a,
 <div class="announce">Start free — 10 hook formulas, no sign-up <a href="https://buy.polar.sh/polar_cl_YhTtG77I2CYNdm2eHCfhWT6qcNwWpDzaopUq40fe5Mp">Get them free →</a></div>
 <div class="wrap">
 <header><div class="nav">
@@ -644,6 +644,7 @@ a:Tac9e,
   </nav>
   <a href="https://backlinklog.com/listing/ghostquantum.loc.cc?utm_source=backlinklog&utm_medium=badge"><img src="https://backlinklog.com/badge/ghostquantum.loc.cc.svg" alt="BacklinkLog" width="160" height="40"></a>
   <a href="https://findesse.com/p/ghost-quantum-ai"><img src="https://findesse.com/badge/ghost-quantum-ai.svg" alt="GhostMail / GHOST QUANTUM etalase on findesse" height="40"></a>
+<a href=https://peerpush.com/p/ghostmail target=_blank rel=noopener><img src=https://peerpush.com/p/ghostmail/badge.png alt='GhostMail on PeerPush' width=230 height=65 loading=lazy style='width:230px;height:auto;'/></a>
 </footer>
 </div>
 
