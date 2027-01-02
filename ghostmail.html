@@ -34,7 +34,7 @@
 <h2>Honest limits</h2>
 <ul>
 <li>You bring your server (PHP 8.2+ + PostgreSQL) and your own SMTP/provider account; deliverability depends on your setup and list quality — no deliverability promises.</li>
-<li>License activation runs on our license server, which is being moved to permanent hosting; your Polar license key and download are issued by Polar immediately regardless.</li>
+<li>License activation runs on our license server (persistent database; permanent hosting move still pending); your Polar license key and download are issued by Polar immediately at checkout regardless.</li>
 <li>Early release (RC1), not Production 1.0: built in public, expect updates and rough edges, report issues to support. Real-SMTP staging smoke tests are still being completed — test on your own staging first.</li>
 </ul>
 <p class="muted">Campaign sending will not be enabled before consent, unsubscribe and suppression handling exist. GhostMail is designed for opt-in email only — never unsolicited bulk mail.</p>
@@ -73,7 +73,7 @@
 <ol>
 <li>Choose an edition and complete Polar checkout.</li>
 <li>Polar confirms payment by signed webhook — never by the success page alone.</li>
-<li>Your license is provisioned automatically and delivered securely by email.</li>
+<li>Your license key and download are issued by Polar immediately at checkout; no waiting on our email.</li>
 <li>Install GhostMail, open the license page, enter the key, activate your domain.</li>
 <li>Moving servers? Deactivate the old domain to free the slot, then activate the new one.</li>
 </ol>
